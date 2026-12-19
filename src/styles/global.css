@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+@theme {
+    --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+    --color-cream: #faf5ef;
+    --color-wine-50: #fbf5f4;
+    --color-wine-100: #f5e6e4;
+    --color-wine-200: #e9cbc7;
+    --color-wine-600: #9b2a33;
+    --color-wine-700: #7c1e27;
+    --color-wine-800: #61161f;
+    --color-wine-900: #451017;
+    --color-wine-950: #2a090d;
+    --color-gold-300: #e8cd8a;
+    --color-gold-400: #d6b25e;
+    --color-gold-500: #b8913a;
+}
+
 @layer base {
     body {
         @apply antialiased;

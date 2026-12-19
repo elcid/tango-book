@@ -64,15 +64,18 @@ er endlich einen neuen komponierten Tango Lo que vendrá nennen, der
 später berühmt wurde.`;
 import '../styles/global.css';
 const currentYear = new Date().getFullYear();
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const buyUrl = "https://abrazosbooks.com/product/tango-in-allen-lebenslagen-anekdoten-uber-musiker-sanger-und-tanzer/";
+const contactUrl = "mailto:tango-book.residence074@passinbox.com";
 ---
 <html lang="de">
 <head>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<Seo 
 		title="Tango in allen Lebenslagen" 
 		description="Anekdoten über Musiker, Sänger und Tänzer" 
-		image={import.meta.env.BASE_URL.replace(/\/?$/, '/') + "TangoBuch.png"}
+		image={base + "TangoBuch.png"}
 	>
 		<script is:inline type="application/ld+json" slot="structured-data">
 			{JSON.stringify({
@@ -96,186 +99,220 @@ const currentYear = new Date().getFullYear();
 					"price": "22.00",
 					"priceCurrency": "EUR",
 					"availability": "https://schema.org/InStock",
-					"url": "https://abrazosbooks.com/product/tango-in-allen-lebenslagen-anekdoten-uber-musiker-sanger-und-tanzer/"
+					"url": buyUrl
 				}
 			})}
 		</script>
 	</Seo>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
-<body class="bg-white text-gray-800 min-h-screen">
+<body class="min-h-screen bg-cream text-gray-800 antialiased">
 {/* Header */}
-<header class="bg-gradient-to-b from-custom-light-red to-custom-red text-white py-12 px-6">
-	<div class="max-w-4xl mx-auto">
-		<h1 class="text-4xl font-bold mb-4 text-black">Tango in allen Lebenslagen</h1>
-		<p class="text-xl mb-8 text-black">Anekdoten über Musiker, Sänger und Tänzer</p>
-		<div class="flex flex-col sm:flex-row gap-4 items-center">
-			<a
-				href="#buy"
-				class="bg-red-500 hover:bg-red-600 text-white font-semibold px-6 py-3 rounded-md transition duration-300 shadow-md text-center"
-			>
-				Jetzt kaufen
-			</a>
-			<a
-				href="mailto:tango-book.residence074@passinbox.com"
-				class="bg-white hover:bg-gray-100 text-red-500 font-semibold px-6 py-3 rounded-md transition duration-300 shadow-md text-center"
-			>
-				Direkten Kontakt zu den Autoren
-			</a>
+<header class="relative overflow-hidden bg-gradient-to-br from-wine-950 via-wine-900 to-wine-800 text-white">
+	<div class="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-wine-600/40 blur-3xl"></div>
+	<div class="pointer-events-none absolute -bottom-40 -left-24 h-96 w-96 rounded-full bg-gold-500/10 blur-3xl"></div>
+	<nav class="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+		<a href="#top" class="font-display text-lg tracking-wide text-white/90">Tango in allen Lebenslagen</a>
+		<div class="hidden items-center gap-7 text-sm text-white/70 md:flex">
+			<a href="#cover" class="transition hover:text-gold-300">Über das Buch</a>
+			<a href="#preview" class="transition hover:text-gold-300">Vorschau</a>
+			<a href="#index" class="transition hover:text-gold-300">Inhalt</a>
+			<a href="#buy" class="transition hover:text-gold-300">Bestellen</a>
+		</div>
+	</nav>
+	<div id="top" class="relative mx-auto grid max-w-6xl items-center gap-12 px-6 pb-20 pt-10 md:grid-cols-[1.05fr_0.95fr] md:pb-28 md:pt-16">
+		<div>
+			<p class="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-gold-300">ABRAZOS Verlag</p>
+			<h1 class="mb-5 font-display text-5xl leading-[1.05] sm:text-6xl">Tango in allen Lebenslagen</h1>
+			<p class="mb-8 max-w-md text-lg text-white/75">Anekdoten über Musiker, Sänger und Tänzer</p>
+			<div class="flex flex-col gap-4 sm:flex-row">
+				<a
+					href="#buy"
+					class="rounded-full bg-gold-400 px-7 py-3 text-center font-semibold text-wine-950 shadow-lg shadow-wine-950/40 transition hover:bg-gold-300"
+				>
+					Jetzt kaufen
+				</a>
+				<a
+					href={contactUrl}
+					class="rounded-full border border-white/25 px-7 py-3 text-center font-semibold text-white transition hover:border-white/60 hover:bg-white/10"
+				>
+					Direkten Kontakt zu den Autoren
+				</a>
+			</div>
+		</div>
+		<div class="justify-self-center">
+			<img
+				src={base + "TangoBuch.png"}
+				alt="Buchcover: Tango in allen Lebenslagen"
+				class="w-52 rounded-xl shadow-2xl ring-1 ring-white/10 sm:w-60 md:w-72"
+			/>
 		</div>
 	</div>
 </header>
 {/* Book Cover Section */}
-<section id="cover" class="py-12 px-6 bg-gray-100">
-	<div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8">
-		<div class="md:w-1/2">
-			<img
-				src="./TangoBuch.png"
-				alt="Cover of Tango in allen Lebenslagen"
-				class="w-full h-auto rounded-lg shadow-md"
-			/>
-		</div>
-		<div class="md:w-1/2">
-			<h2 class="text-3xl font-bold mb-4">Über das Buch</h2>
-			<p class="text-lg mb-6">
+<section id="cover" class="bg-cream px-6 py-20 md:py-24">
+	<div class="mx-auto max-w-3xl">
+		<h2 class="mb-10 text-center font-display text-3xl text-wine-950 md:text-4xl">Über das Buch</h2>
+		<div class="space-y-6 text-lg leading-relaxed text-gray-700">
+			<p class="text-xl text-wine-950">
 				„Tango in allen Lebenslagen“ ist ein faszinierendes Sammelwerk von Anekdoten, die die Welt des Tangos beleben. Von berühmten Komponisten wie Carlos Gardel bis hin zu unvergesslichen Tänzern und Musikern – dieses Buch erzählt die Geschichte des Tangos aus vielfältigen Perspektiven.
 			</p>
-			<p class="text-lg mb-6">
+			<p>
 				Die Autoren, Dr. J. Rodrigo Reyes Martínez und Monika Fröhlich, führen den Leser durch die lebendige Kultur des Tangos, wobei jeder Beitrag Einblicke in die Herzen und Seelen derjenigen gibt, die diese kulturelle Schatztruhe geschaffen haben.
 			</p>
-			<p class="text-lg mb-6">
+			<p>
 				Ob Sie Tango lieben oder neu im Genre sind – dieses Buch bietet einen tiefgehenden Einblick in die Welt des Tangos und seine bedeutenden Figuren.
 			</p>
 		</div>
 	</div>
 </section>
 {/* Preview Section */}
-<section id="preview" class="py-12 px-6">
-	<div class="max-w-4xl mx-auto">
-		<h2 class="text-3xl font-bold mb-8 text-center">Inhaltliche Vorschau</h2>
-		<div class="space-y-8">
-			<!-- Preview Card 1 (Left) -->
-			<div class="flex flex-col md:flex-row gap-8 items-center">
-				<PreviewCard
-					title="Anekdote 1: Das Äffchen - Chaplin tanzt Tango"
-					content={content1}
-					image="./img_1.png"
-					imageCaption="Chaplin und Gardel in Nizza"
-					class="md:w-1/2"
-					videoUrl="https://www.youtube.com/watch?v=0r5tjUC6rqg"
-					videoCaption="El monito, Juilo Caros Sextett 1925"
-				/>
-			</div>
-			<!-- Preview Card 2 (Right) -->
-			<div class="flex flex-col md:flex-row-reverse gap-8 items-center">
-				<PreviewCard
-					title="Anekdote 24: Nicht für Romantiker"
-					content={content2}
-					image="./img_2.png"
-					imageCaption="Domingo Federico's Orchester"
-					class="md:w-1/2"
-					videoUrl="https://www.youtube.com/watch?v=nJt5L_-vZ5w"
-					videoCaption="Miguel Caló mit Raúl Berón (29-04-1942)"
-				/>
-			</div>
-			<!-- Preview Card 3 (Left) -->
-			<div class="flex flex-col md:flex-row gap-8 items-center">
-				<PreviewCard
-					title="Anekdote 50: Ein fast vergessener Tango"
-					content={content3}
-					image="./img_3.jpeg"
-					imageCaption="Gallo Ciego Orchestrierung"
-					class="md:w-1/2"
-					videoUrl="https://www.youtube.com/watch?v=cp4Zx-gHavo"
-					videoCaption="Interview von Lavallén 2017 in Spanisch"
-				/>
-			</div>
-			<!-- Preview Card 4 (Right) -->
-			<div class="flex flex-col md:flex-row-reverse gap-8 items-center">
-				<PreviewCard
-					title="Anekdote 113: Was kommen wird"
-					content={content4}
-					image="./img_4.jpg"
-					imageCaption="Troilo und Piazzolla"
-					class="md:w-1/2"
-					videoUrl="https://www.youtube.com/watch?v=UZ9yOQS6Gwk"
-					videoCaption="Lo que vendrá aufgenommen von Troilo 1963"
-				/>
-			</div>
+<section id="preview" class="bg-white px-6 py-20 md:py-24">
+	<div class="mx-auto max-w-5xl">
+		<h2 class="mb-2 text-center font-display text-3xl text-wine-950 md:text-4xl">Inhaltliche Vorschau</h2>
+		<div class="mx-auto mb-14 h-px w-16 bg-gold-400"></div>
+		<div class="space-y-16 md:space-y-20">
+			<PreviewCard
+				title="Anekdote 1: Das Äffchen - Chaplin tanzt Tango"
+				content={content1}
+				image={base + "img_1.png"}
+				imageCaption="Chaplin und Gardel in Nizza"
+				videoUrl="https://www.youtube.com/watch?v=0r5tjUC6rqg"
+				videoCaption="El monito, Juilo Caros Sextett 1925"
+			/>
+			<PreviewCard
+				title="Anekdote 24: Nicht für Romantiker"
+				content={content2}
+				image={base + "img_2.png"}
+				imageCaption="Domingo Federico's Orchester"
+				videoUrl="https://www.youtube.com/watch?v=nJt5L_-vZ5w"
+				videoCaption="Miguel Caló mit Raúl Berón (29-04-1942)"
+				reverse
+			/>
+			<PreviewCard
+				title="Anekdote 50: Ein fast vergessener Tango"
+				content={content3}
+				image={base + "img_3.jpeg"}
+				imageCaption="Gallo Ciego Orchestrierung"
+				videoUrl="https://www.youtube.com/watch?v=cp4Zx-gHavo"
+				videoCaption="Interview von Lavallén 2017 in Spanisch"
+			/>
+			<PreviewCard
+				title="Anekdote 113: Was kommen wird"
+				content={content4}
+				image={base + "img_4.jpg"}
+				imageCaption="Troilo und Piazzolla"
+				videoUrl="https://www.youtube.com/watch?v=UZ9yOQS6Gwk"
+				videoCaption="Lo que vendrá aufgenommen von Troilo 1963"
+				reverse
+			/>
 		</div>
 	</div>
 </section>
 {/* Index Section */}
-<section id="index" class="py-12 px-6 bg-white">
-	<div class="max-w-4xl mx-auto">
-		<h2 class="text-3xl font-bold mb-8 text-center">Inhaltsverzeichnis</h2>
-		<div class="bg-gray-50 p-6 rounded-lg shadow-sm">
-			<ul class="list-decimal list-inside space-y-2">
-				<li class="text-lg"><a href={import.meta.env.BASE_URL.replace(/\/?$/, '/') + "book/vorwort/"} class="text-blue-600 hover:text-blue-800 hover:underline">Vorwort</a></li>
-				<li class="text-lg"><a href={import.meta.env.BASE_URL.replace(/\/?$/, '/') + "book/salida/"} class="text-blue-600 hover:text-blue-800 hover:underline">Salida</a></li>
-				<li class="text-lg"><a href={import.meta.env.BASE_URL.replace(/\/?$/, '/') + "book/kurze-tangogeschichte/"} class="text-blue-600 hover:text-blue-800 hover:underline">Kurze Tangogeschichte</a></li>
-				<li class="font-medium">Anekdoten
-					<ul class="list-disc list-inside pl-6 space-y-1 mt-2">
-						<li>Lustiges</li>
-						<li>Zu einzelnen Tangos</li>
-						<li>Künstler</li>
-						<li>Politik</li>
-						<li>Kultur</li>
-						<li>Fussball</li>
-						<li>Dies und Das</li>
-					</ul>
+<section id="index" class="bg-cream px-6 py-20 md:py-24">
+	<div class="mx-auto max-w-3xl">
+		<h2 class="mb-2 text-center font-display text-3xl text-wine-950 md:text-4xl">Inhaltsverzeichnis</h2>
+		<div class="mx-auto mb-12 h-px w-16 bg-gold-400"></div>
+		<div class="rounded-2xl border border-wine-100 bg-white p-6 shadow-sm md:p-10">
+			<ol class="space-y-4">
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">1.</span>
+					<a href={base + "book/vorwort/"} class="font-medium text-wine-800 underline-offset-4 hover:underline">Vorwort</a>
 				</li>
-				<li class="font-medium">Diskographien des Tango</li>
-				<li class="font-medium">Biographisches
-					<ul class="list-disc list-inside pl-6 space-y-1 mt-2">
-						<li>Sänger</li>
-						<li>Musiker</li>
-						<li>Tango Dichter</li>
-						<li>Tänzer</li>
-						<li>Orchester</li>
-					</ul>
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">2.</span>
+					<a href={base + "book/salida/"} class="font-medium text-wine-800 underline-offset-4 hover:underline">Salida</a>
 				</li>
-				<li class="text-lg"><a href={import.meta.env.BASE_URL.replace(/\/?$/, '/') + "book/glossar/"} class="text-blue-600 hover:text-blue-800 hover:underline">Glossar</a></li>
-				<li class="text-lg"><a href={import.meta.env.BASE_URL.replace(/\/?$/, '/') + "book/zeittafel/"} class="text-blue-600 hover:text-blue-800 hover:underline">Zeittafel</a></li>
-				<li class="text-lg"><a href={import.meta.env.BASE_URL.replace(/\/?$/, '/') + "book/internetlinks/"} class="text-blue-600 hover:text-blue-800 hover:underline">Internetlinks</a></li>
-			</ul>
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">3.</span>
+					<a href={base + "book/kurze-tangogeschichte/"} class="font-medium text-wine-800 underline-offset-4 hover:underline">Kurze Tangogeschichte</a>
+				</li>
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">4.</span>
+					<div class="flex-1">
+						<span class="font-medium text-wine-900">Anekdoten</span>
+						<ul class="mt-3 flex flex-wrap gap-2">
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Lustiges</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Zu einzelnen Tangos</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Künstler</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Politik</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Kultur</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Fussball</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Dies und Das</li>
+						</ul>
+					</div>
+				</li>
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">5.</span>
+					<span class="font-medium text-wine-900">Diskographien des Tango</span>
+				</li>
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">6.</span>
+					<div class="flex-1">
+						<span class="font-medium text-wine-900">Biographisches</span>
+						<ul class="mt-3 flex flex-wrap gap-2">
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Sänger</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Musiker</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Tango Dichter</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Tänzer</li>
+							<li class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">Orchester</li>
+						</ul>
+					</div>
+				</li>
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">7.</span>
+					<a href={base + "book/glossar/"} class="font-medium text-wine-800 underline-offset-4 hover:underline">Glossar</a>
+				</li>
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">8.</span>
+					<a href={base + "book/zeittafel/"} class="font-medium text-wine-800 underline-offset-4 hover:underline">Zeittafel</a>
+				</li>
+				<li class="flex items-baseline gap-3 text-lg">
+					<span class="w-6 shrink-0 text-right font-display text-wine-600">9.</span>
+					<a href={base + "book/internetlinks/"} class="font-medium text-wine-800 underline-offset-4 hover:underline">Internetlinks</a>
+				</li>
+			</ol>
 		</div>
 	</div>
 </section>
 {/* Buy Section */}
-<section id="buy" class="py-24 px-6 bg-gray-100">
-	<div class="max-w-4xl mx-auto">
-		<h2 class="text-4xl font-bold mb-12 text-center">Jetzt bestellen</h2>
-
-		<div class="grid md:grid-cols-2 gap-12 items-start">
-			{/* Price and Details */}
-			<div class="space-y-6 text-center md:text-left">
-				<p class="text-3xl font-bold mb-4">Preis: €22,00</p>
-				<div class="space-y-4 text-lg">
-					<p class="max-w-md mx-auto md:mx-0">Inklusive Versandkosten. </p>
-					<p><strong>Format:</strong> Taschenbuch (237 Seiten)</p>
-					<p><strong>ISBN:</strong> 978-3-96847-001-2</p>
-				</div>
+<section id="buy" class="bg-wine-950 px-6 py-20 text-white md:py-24">
+	<div class="mx-auto max-w-4xl text-center">
+		<h2 class="mb-3 font-display text-3xl md:text-4xl">Jetzt bestellen</h2>
+		<p class="mb-10 text-white/70">Inklusive Versandkosten.</p>
+		<div class="mx-auto grid max-w-2xl grid-cols-1 gap-px overflow-hidden rounded-2xl bg-white/10 sm:grid-cols-3">
+			<div class="bg-wine-950 px-6 py-6">
+				<p class="text-xs uppercase tracking-widest text-gold-300">Preis</p>
+				<p class="mt-1 font-display text-3xl">€22,00</p>
 			</div>
-
-			{/* Buy Button */}
-			<div class="md:w-1/2">
-				<a
-					href="https://abrazosbooks.com/product/tango-in-allen-lebenslagen-anekdoten-uber-musiker-sanger-und-tanzer/"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="bg-red-500 hover:bg-red-600 text-white font-semibold px-6 py-3 rounded-md transition duration-300 shadow-md block md:w-full text-center"
-				>
-					Kaufen bei Abrazos Verlag
-				</a>
+			<div class="bg-wine-950 px-6 py-6">
+				<p class="text-xs uppercase tracking-widest text-gold-300">Format</p>
+				<p class="mt-1">Taschenbuch (237 Seiten)</p>
+			</div>
+			<div class="bg-wine-950 px-6 py-6">
+				<p class="text-xs uppercase tracking-widest text-gold-300">ISBN</p>
+				<p class="mt-1">978-3-96847-001-2</p>
 			</div>
 		</div>
+		<a
+			href={buyUrl}
+			target="_blank"
+			rel="noopener noreferrer"
+			class="mt-10 inline-block rounded-full bg-gold-400 px-8 py-3 font-semibold text-wine-950 shadow-lg transition hover:bg-gold-300"
+		>
+			Kaufen bei Abrazos Verlag
+		</a>
+		<p class="mt-6 text-sm text-white/60">
+			Fragen? <a href={contactUrl} class="text-gold-300 underline-offset-4 hover:underline">Direkter Kontakt zu den Autoren</a>
+		</p>
 	</div>
 </section>
 {/* Footer */}
-<footer class="bg-gray-800 text-white py-8 px-6">
-	<div class="max-w-4xl mx-auto">
-		<p class="text-center">© {currentYear} ABRAZOS Verlag. Alle Rechte vorbehalten.</p>
-	</div>
+<footer class="border-t border-white/10 bg-wine-950 px-6 py-8 text-white/50">
+	<p class="mx-auto max-w-6xl text-center text-sm">© {currentYear} ABRAZOS Verlag. Alle Rechte vorbehalten.</p>
 </footer>
 </body>
 </html>
