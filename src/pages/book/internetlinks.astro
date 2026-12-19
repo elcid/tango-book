@@ -25,7 +25,7 @@ const linkSections = [
     },
     {
         icon: '📚',
-        title: 'Wikipedia Links',
+        title: 'Wikipedia-Links',
         description: '',
         links: [
             { href: 'https://en.wikipedia.org/wiki/TangoVia_Buenos_Aires', text: 'W[1]: TangoVia Buenos Aires' },
@@ -54,11 +54,11 @@ const linkSections = [
   title="Internetlinks"
   heading="Internetlinks"
   icon="🌐"
-  tooltip="Links die in Buch genannt werden"
+  tooltip="Links, die im Buch genannt werden"
   description="Weiterführende Internetlinks zum Tango: Quellen, Blogs, Wikipedia-Artikel und Videos rund um die Welt des Tango Argentino."
 >
-    <p class="mx-auto mb-10 max-w-2xl text-center text-lg leading-relaxed text-gray-600">
-        Hier einige Links, die im dem Buch angegeben wurden.
+    <p class="hyphens-auto mx-auto mb-10 max-w-2xl text-justify text-lg leading-relaxed text-gray-600">
+        Hier einige Links, die im Buch angegeben wurden.
     </p>
     <div class="space-y-8">
         {linkSections.map(section => <LinkSection {...section} />)}

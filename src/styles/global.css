@@ -25,6 +25,10 @@
 /* Chapter body text */
 .chapter-prose {
     @apply space-y-4 text-[1.0625rem] leading-relaxed text-gray-700;
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    hyphenate-limit-chars: 6 3 2;
 }
 
 /* Tooltip Styles */

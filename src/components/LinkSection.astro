@@ -20,7 +20,7 @@ const { icon, title, description, links } = Astro.props;
         <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-xl ring-1 ring-wine-100" aria-hidden="true">{icon}</span>
         <h2 class="font-display text-2xl text-wine-950">{title}</h2>
     </div>
-    {description && <p class="mb-5 leading-relaxed text-gray-600">{description}</p>}
+    {description && <p class="hyphens-auto mb-5 text-justify leading-relaxed text-gray-600">{description}</p>}
     <div class="grid grid-cols-1 gap-3 md:grid-cols-2">
         {links.map(link => (
             <a href={link.href} target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 rounded-xl border border-wine-100 bg-white px-4 py-3 transition hover:border-wine-600/40 hover:shadow-sm">
