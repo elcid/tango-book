@@ -46,7 +46,7 @@ const glossaryItems = [
             const definition = rest.join(': ');
             return (
                 <div class="grid gap-1 py-3 md:grid-cols-[10rem_1fr] md:gap-6">
-                    <dt class="font-display text-lg leading-snug text-wine-900">{term}</dt>
+                    <dt id={term === 'Milonga' ? 'milonga' : undefined} class="font-display text-lg leading-snug text-wine-900">{term}</dt>
                     <dd class="leading-relaxed text-gray-700">{definition}</dd>
                 </div>
             );

@@ -1,23 +1,25 @@
 ---
 import ChapterPage from '../../components/ChapterPage.astro';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 
 <ChapterPage
   title="Salida"
   heading="Salida"
   description="Salida — die ersten Schritte des Tangos. Eine Einführung in die Wiederentdeckung des Tango als Tanzform und seine weltweite Verbreitung."
-  quote="Salida: Wörtlich: Ausgang, hinaus gehen;"
+  quote="Salida: Wörtlich: Ausgang, hinausgehen;"
   quoteBy="Die ersten Schritte, um einen Tango zu beginnen."
 >
     <div class="chapter-prose">
         <p>
             Seit seines “Wiedererwachens” Mitte der achtziger Jahre des letzten
             Jahrhunderts wurde der Tango enger erfasst als Tanzform und
-            hat in fast allen Ländern der Erde Aufmerksamkeit bekommen. In
+            in fast allen Ländern der Erde wiederentdeckt. In
             Deutschland hat heutzutage fast jede Stadt ihre Tangoszene mit
-            Milongas¹ - den Tangoclubs. </p>
+            Milongas<sup><a href={base + "book/glossar/#milonga"} title="Milonga im Glossar">1</a></sup> – den Tangoclubs.
+        </p>
         <p>
-            Als ich (Rodrigo) vor einigen Jahren begann Geschichten des Tango
+            Als ich vor einigen Jahren begann Geschichten des Tango
             ins Internet zu stellen, war es aus dem Impuls heraus einiges aus
             der Zeit des klassischen Tangos den deutschen Interessierten bekannt
             zu machen. Zuerst fand ich reichlich Material im Internet selber. Vieles
@@ -25,24 +27,25 @@ import ChapterPage from '../../components/ChapterPage.astro';
             Kontext des Geschehens, Namen von Künstlern und historischen Ereignissen
             Argentiniens schon kannten. Ich fand auch in der Bibliothek
             des Iberoamerikanischen Instituts in Berlin reichlich Material von Geschichten
-            über die Tangos, die Abends in den Milongas gespielt wurden. </p>
+            über die Tangos, die Abends in den Milongas gespielt werden.
+        </p>
         <p>
-            Viele der Menschen, die sich für Tango interessieren sind zuerst eher
-            durch die Musik von <span style="font-variant: small-caps;">Astor Piazzolla</span> als die z.B. eines <span style="font-variant: small-caps;">Aníbal
+            Viele der Menschen, die sich für Tango interessieren, sind zuerst eher
+            durch die Musik von <span style="font-variant: small-caps;">Astor Piazzolla</span> als die z. B. eines <span style="font-variant: small-caps;">Aníbal
             Troilo</span> inspiriert worden. Wobei es ohne Troilo und später Osvaldo
             Pugliese, bei dem Piazzolla seine Anfänge als Tangomusiker
             absolvierte, einen ganz anderen Piazzolla gegeben hätte. Aber die
             Musik der klassischen Periode des Tangos von 1935 bis 1955 bleibt
-            fremd für die Meisten oder es dauert Jahre bis sie vertraut wird.
-            Der staccatto Rhythmik eines <span style="font-variant: small-caps;">Juan D’Arienzo</span> den melodischen
+            fremd für die meisten oder es dauert Jahre bis sie vertraut wird.
+            Der staccato-Rhythmik eines <span style="font-variant: small-caps;">Juan D’Arienzo</span>, der melodischen
             Tangos von <span style="font-variant: small-caps;">Carlos Di Sarli</span> oder der Dramatik von Pugliese
             sind etwas leichter zu folgen, aber die Stile dazwischen werden nicht entsprechend gewürdigt. Zuhörer, die mit der Kammermusik des 19.
             Jahrhunderts, der Klaviermusik von Chopin und der italienischen Oper
-            vertraut sind, werden den Tango-Interpretationen leichter folgen kön-
-            nen, als jene die sich eher mit Pop Musik des 20 Jahrhunderts beschäftigt
-             haben. Wobei der Jazz eine mittlere Position einnimmt; viele
+            vertraut sind, werden den Tango-Interpretationen leichter folgen können,
+            als jene, die sich eher mit Popmusik des 20. Jahrhunderts beschäftigt
+            haben. Wobei der Jazz eine mittlere Einstellung einnimmt, viele
             Tangomusiker spielten auch in Jazz-Kapellen oder waren besonders
-            von Jazzmusik beeinflusst. <br/>
-            ......... </p>
+            von Jazzmusik beeinflusst.
+        </p>
     </div>
 </ChapterPage>
