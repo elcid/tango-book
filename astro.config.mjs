@@ -15,5 +15,6 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()]
   },
-  site: 'https://tangobuch.jorge-rodrigo.de',
+  site: 'https://elcid.github.io',
+  base: '/tango-book',
 });
