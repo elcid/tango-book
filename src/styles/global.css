@@ -21,6 +21,12 @@
         @apply antialiased;
     }
 }
+
+/* Chapter body text */
+.chapter-prose {
+    @apply space-y-4 text-[1.0625rem] leading-relaxed text-gray-700;
+}
+
 /* Tooltip Styles */
 [data-tooltip] {
     position: relative;

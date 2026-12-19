@@ -1,10 +1,9 @@
 ---
+
 // src/pages/book/internetlinks.astro
 
-import Layout from '../../layouts/Layout.astro';
+import ChapterPage from '../../components/ChapterPage.astro';
 import LinkSection from '../../components/LinkSection.astro';
-
-const backUrl = import.meta.env.BASE_URL.replace(/\/?$/, "/") + "#index";
 
 const linkSections = [
     {
@@ -50,39 +49,18 @@ const linkSections = [
     }
 ];
 ---
-<Layout
+
+<ChapterPage
   title="Internetlinks"
+  heading="Internetlinks"
+  icon="🌐"
+  tooltip="Links die in Buch genannt werden"
   description="Weiterführende Internetlinks zum Tango: Quellen, Blogs, Wikipedia-Artikel und Videos rund um die Welt des Tango Argentino."
-/>
-<div class="min-h-screen bg-cream px-6 py-12 md:py-16">
-    <div class="mx-auto max-w-4xl">
-        <div class="mb-8">
-            <a
-                    href={backUrl}
-                    class="inline-flex items-center gap-2 rounded-full border border-wine-200 bg-white px-4 py-2 text-sm font-medium text-wine-800 transition hover:border-wine-600 hover:bg-wine-50"
-            >
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                    <path fill-rule="evenodd" d="M9.707 14.707a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 1.414L7.414 9H15a1 1 0 110 2H7.414l2.293 2.293a1 1 0 010 1.414z" clip-rule="evenodd" />
-                </svg>
-                Zurück zum Inhaltsverzeichnis
-            </a>
-        </div>
-        <div class="rounded-2xl border border-wine-100 bg-white p-6 shadow-sm md:p-12">
-            <!-- Tooltip implementation using global styles -->
-            <header class="mb-10 text-center">
-                <h1 class="font-display text-4xl text-wine-950 md:text-5xl"
-                    data-tooltip="Links die in Buch genannt werden">
-                    🌐 Internetlinks
-                </h1>
-                <div class="mx-auto mt-5 h-px w-16 bg-gold-400"></div>
-            </header>
-            <p class="mx-auto mb-10 max-w-2xl text-center text-lg leading-relaxed text-gray-600">
-                Hier einige Links, die im dem Buch angegeben wurden.
-            </p>
-            <div class="space-y-8">
-                {linkSections.map(section => <LinkSection {...section} />)}
-            </div>
-        </div>
+>
+    <p class="mx-auto mb-10 max-w-2xl text-center text-lg leading-relaxed text-gray-600">
+        Hier einige Links, die im dem Buch angegeben wurden.
+    </p>
+    <div class="space-y-8">
+        {linkSections.map(section => <LinkSection {...section} />)}
     </div>
-</div>
-</Layout>
+</ChapterPage>
