@@ -1,0 +1,218 @@
+---
+import ChapterPage from '../../components/ChapterPage.astro';
+import YouTubeLink from '../../components/YouTubeLink.astro';
+
+const firstRecords = [
+  {
+    orchestra: 'Ricardo Tanturi',
+    records: [
+      {
+        text: '<em>Tierrita</em> von Agustín Bardi',
+        href: 'https://www.youtube.com/watch?v=6YhYn1m5h8I',
+      },
+      {
+        text: 'und <em>A la luz del candil</em> von Carlos V. G. Flores und Julio Navarrine am 23. Juni 1937',
+        href: 'https://www.youtube.com/watch?v=fEChqn5cPpE',
+      },
+    ],
+  },
+  {
+    orchestra: 'Aníbal Troilo',
+    records: [
+      {
+        text: '<em>Comme il fault</em> von Eduardo Arolas und',
+        href: 'https://www.youtube.com/watch?v=NZObPcOl4d0',
+      },
+      {
+        text: '<em>Tinta verde</em> von Agustín Bardi am 7. März 1938',
+        href: 'https://www.youtube.com/watch?v=yrKxFTKu7fs',
+      },
+    ],
+  },
+  {
+    orchestra: 'Carlos Di Sarli',
+    records: [
+      {
+        text: '<em>El retirao</em> von Carlos Posadas und',
+        href: 'https://www.youtube.com/watch?v=2IoqrkvZMgo',
+      },
+      {
+        text: '<em>Corazón</em> von Di Sarli und Héctor Marcó am 11. Dezember 1939',
+        href: 'https://www.youtube.com/watch?v=e41rtnI2zbo',
+      },
+    ],
+  },
+  {
+    orchestra: "Ángel D'Agostino",
+    records: [
+      {
+        text: '<em>Muchacho</em> von Edgardo Donato und Celedonio Flores',
+        href: 'https://www.youtube.com/watch?v=TxuIAWLfaRk',
+      },
+      {
+        text: 'und <em>No aflojés</em> von Pedro Maffia und Mario Battistella am 13. November 1940',
+        href: 'https://www.youtube.com/watch?v=C84epCqwMtA',
+      },
+    ],
+  },
+  {
+    orchestra: 'Miguel Caló',
+    records: [
+      {
+        text: '<em>Bajo un cielo de estrellas</em> von Enrique Francini und José María Contursi und',
+        href: 'https://www.youtube.com/watch?v=HIYzQb5fBVY',
+      },
+      {
+        text: '<em>Yo soy el tango</em> von Domingo Federico und Homero Expósito am 12. März 1941',
+        href: 'https://www.youtube.com/watch?v=CnIM98Vv78U',
+      },
+    ],
+  },
+  {
+    orchestra: 'Osvaldo Pugliese',
+    records: [
+      {
+        text: '<em>El rodeo</em> von Agustín Bardi und',
+        href: 'https://www.youtube.com/watch?v=yX0qmPFx-hE',
+      },
+      {
+        text: '<em>Farol</em> von Virgílio und Homero Expósito am 15. Juli 1943',
+        href: 'https://www.youtube.com/watch?v=UE6UgW6RHyw',
+      },
+    ],
+  },
+  {
+    orchestra: 'Alfredo Gobbi',
+    records: [
+      {
+        text: '<em>La viruta</em> von Vicente Greco und',
+        href: 'https://www.youtube.com/watch?v=BxfOL1QAWJg',
+      },
+      {
+        text: '<em>La entreterriana</em> von Alfredo Gobbi selbst am 16. Mai 1947',
+        href: 'https://www.youtube.com/watch?v=B-Bm3sO5q2A',
+      },
+    ],
+  },
+];
+---
+
+<ChapterPage
+  title="Diskographien des Tangos"
+  heading="Diskographien des Tangos"
+  description="Diskographien des Tangos — die ersten Schallplattenaufnahmen der großen Orchester, die Aufnahmen der vierziger Jahre und Golden Instrumentals, mit Hörbeispielen auf YouTube."
+>
+    <div class="chapter-prose">
+        <h2 class="text-left font-display text-2xl text-wine-950">Liste der ersten Schallplatten</h2>
+        <p>
+            Die erste Schallplattenaufnahme war der Durchbruch jedes Orchesters, dabei wurden die Tango-Kompositionen besonders sorgfältig ausgewählt. Hier eine Auflistung der A und B-Seiten einiger Orchester:
+        </p>
+        <div class="space-y-6">
+            {firstRecords.map(({ orchestra, records }) => (
+                <section>
+                    <h3 class="text-left font-display text-lg text-wine-900">{orchestra}:</h3>
+                    <div class="mt-2 space-y-3">
+                        {records.map((record) => (
+                            <div class="flex flex-wrap items-center justify-between gap-3">
+                                <p class="min-w-[14rem] flex-1" set:html={record.text} />
+                                <YouTubeLink href={record.href} label="Musik auf YouTube anhören" />
+                            </div>
+                        ))}
+                    </div>
+                </section>
+            ))}
+        </div>
+
+        <h2 class="pt-4 text-left font-display text-2xl text-wine-950">Die Aufnahmen der vierziger Jahre</h2>
+        <p>
+            Diese kleine Statistik zeigt die Anzahl der Aufnahmen von 1940 bis 1949 aufgeteilt in Sänger, Sängerinnen und Orchester:
+        </p>
+        <p>
+            <strong>Sänger:</strong> Armando Moreno<sup><a href="#fussnote-1" class="text-wine-700">1</a></sup>: 129 Aufnahmen - Alberto Castillo: 115 - Ángel Vargas: 106 - Carlos Roldán: 106 - Francisco Fiorentino: 92 - Alberto Marino: 71 - Alberto Podestá: 64 - Raúl Berón: 63 - Roberto Rufino: 63 - Raúl Iriarte: 61 - Oscar Serpa: 60 - Carlos Dante: 57 - Enrique Campos: 54 - Romeo Gavioli: 52 - Julio Martel: 51.
+        </p>
+        <p>
+            <strong>Sängerinnen:</strong> Libertad Lamarque: 74 - Mercedes Simone: 27 - Tania: 10 - Nelly Omar: 10 - María de la Fuente: 8 - Carmen Duval: 8 - Azucena Maizani: 8 - Lita Morales: 8 - Carmen del Moral: 6 - Amanda Ledesma: 6.
+        </p>
+        <p>
+            <strong>Orchester:</strong> Francisco Canaro<sup><a href="#fussnote-2" class="text-wine-700">2</a></sup>: 345 - Juan D'Arienzo: 232 - Aníbal Troilo: 189 - Enrique Rodríguez: 172 - Carlos Di Sarli: 156 - Miguel Caló: 151 - Francisco Lomuto: 148 - Ricardo Tanturi: 140 - Rodolfo Biagi: 113 - Alfredo De Angelis: 113 - Osvaldo Fresedo: 110 - Ángel D'Agostino: 106 - Roberto Firpo: 100 - Osvaldo Pugliese: 94 - Domingo Federico: 62.
+        </p>
+
+        <h2 class="pt-4 text-left font-display text-2xl text-wine-950">Golden Instrumentals</h2>
+        <p>
+            In der goldenen Zeit des Tangos wurden die Sänger immer wichtiger und deswegen ist der große Teil der Aufnahmen gesungen. Dennoch hat jedes der großen Tangoorchester auch Instrumentaltangos aufgenommen, in denen es sein ganzes Können zeigte. Troilo, Pugliese und Di Sarli machten das gleich mehrmals; man findet einige Instrumentaltangos, die besonders durch ein Orchester geprägt worden sind oder zu ihrem „Symbol“ wurden.
+        </p>
+        <p>
+            Hier eine Sammlung von Beispielen:
+        </p>
+        <p>
+            Bei Pugliese ist die Suche einfach: es kann nur <em>La yumba</em> sein, die Hymne des Orchesters seit es im <em>Café Nacional</em> uraufgeführt wurde, aber erst im Jahr 1946 zum ersten Mal aufgenommen wurde.
+        </p>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+            <p class="min-w-[14rem] flex-1">
+                → <em>La yumba</em>, 1,3 Millionen Aufrufe auf YouTube! Nicht schlecht für einen instrumentalen Tango.
+            </p>
+            <YouTubeLink href="https://www.youtube.com/watch?v=lHbWqiVaUHY" label="Musik auf YouTube anhören" />
+        </div>
+        <p>
+            <em>A la gran muñeca</em> wurde von Di Sarli mehrmals aufgenommen, die letzte Aufnahme von 1954 scheint die Beste zu sein (s. meine Anekdote 43 auf Seite 64).
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=coVy25CcPzA" label="Musik auf YouTube anhören" />
+        <p>
+            Bei Troilo ist die Suche schwerer, seine vielleicht wichtigste Instrumentalaufnahme ist <em>Responso</em>, 1951 aufgenommen als postume Widmung an seinen Freund und Mitarbeiter in vielen Tangos: den Dichter Homero Manzi, der kurz davor gestorben war.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=R1pnvKETTU8" label="Musik auf YouTube anhören" />
+        <p>
+            Auch seine Aufnahme von <em>Recuerdos de bohemia</em> mit Musik von Enrique Delfino sollte erwähnt werden als ein Konzerttango, von Argentino Galván arrangiert (s. Anekdote 30 auf Seite 43).
+        </p>
+        <p>
+            Alfredo De Angelis hat mit dem Tango von Anselmo Aieta <em>Pavadita</em> 1958 seine beste Instrumentaltango Aufnahme hinterlassen.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=jD22WsLvFE8" label="Musik auf YouTube anhören" />
+        <p>
+            Ähnlich bei Ángel D'Agostino und seiner Aufnahme <em>Café Dominguez</em> von 1955 (mit der bekannten Glosse von Julián Centeya rezitiert am Anfang des Stückes). Der Arrangeur dieser berühmten Aufnahme war ein Meister des Bandoneons und gefragter Arrangeur: Máximo Mori.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=pCyjC50m8vs" label="Musik auf YouTube anhören" />
+        <p>
+            Das Orchester von Raúl Kaplún hat wenige Aufnahmen gemacht, aber unter diesen ist <em>Tierra querida</em> (1950) von Julio De Caro als eine der schönsten Instrumentalaufnahmen überhaupt. Hier eine moderne Version von Kaplun's Arrangement:
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=1AGRxWz0zFw" />
+        <p>
+            Pedro Laurenz hat 1937 mit der Aufnahme des Tangos <em>Arrabal</em> Geschichte gemacht.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=BViHDb9GyAM" label="Musik auf YouTube anhören" />
+        <p>
+            Man könnte auch <em>Orgullo criollo</em> von 1941 als Musterbeispiel für Laurenz „rauen“ Stil wählen.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=D2EOEqxO3SM" label="Musik auf YouTube anhören" />
+        <p>
+            Osvaldo Fresedo hat mit Piazzolla Tango <em>Prepárense</em> im Jahr 1950 ein wunderbares Gleichgewicht zwischen Dramatik, Romantik und Ausdruck gefunden.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=tw2Z1V7VsOw" label="Musik auf YouTube anhören" />
+        <p>
+            Für die Tangueros ist klar der Tango <em>Tigre Viejo</em> von Salvador Grupillo der Favorit.<sup><a href="#fussnote-3" class="text-wine-700">3</a></sup>
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=ONlHw0Atp8Q" label="Musik auf YouTube anhören" />
+        <p>
+            Domingo Federico hat mit seinem eigenen Tango <em>Saludos</em>, den er 1944 aufnahm, seine Instrumentalhymne gefunden.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=mzF-qbsTbr4" label="Musik auf YouTube anhören" />
+        <p>
+            Enrique Mario Francini hat mit seinem eigenen Orchester 1955 seinen schönen Tango <em>Tema otoñal</em> aufgenommen.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=0gEFGrEosM8" label="Musik auf YouTube anhören" />
+        <p>
+            Francini-Pontier (s. Seite 214) haben mit <em>A los amigos</em> von Pontier und 1950 Geschichte geschrieben.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=t7PjBgFs4AU" label="Musik auf YouTube anhören" />
+        <p>
+            Horacio Salgán nahm 1964 seinen berühmten Tango <em>A fuego lento</em> auf (s. Seite Anekdote 86 auf Seite 105). Er gehört nicht zur goldenen Zeit, deswegen nehme ich seine Aufnahme aus dem Jahre 1957 des Tangos <em>Recuerdo</em> von Pugliese. Nach der Aufnahme von De Caro aus den Zwanzigern und in den Vierzigern von Pugliese selbst, wo er am Arrangement von De Caro nichts geändert hat, hatte sich keiner getraut diesen schwierigen Tango aufzunehmen. Bei seiner ersten Schallplatte schafft Salgán das Meisterstück diesen Tango zu neuem Leben zu erwecken und Pugliese lobt: es sei die beste Aufnahme von seinem Tango.
+        </p>
+        <YouTubeLink href="https://www.youtube.com/watch?v=qUymgzebVb0" label="Musik auf YouTube anhören" />
+    </div>
+
+    <div class="mt-10 space-y-2 border-t border-wine-100 pt-6 text-sm leading-relaxed text-gray-600">
+        <p id="fussnote-1"><span class="text-wine-700">1</span> Moreno hat nicht nur Tangos mit Rodríguez Orchestern aufgenommen, sondern auch Foxtrotts, pasodobles, ...</p>
+        <p id="fussnote-2"><span class="text-wine-700">2</span> Canaros Aufnahmen beinhalten: Eigenes Orchester und in Quinteto Pirincho; mit Firpo Orchester und in Quartett mit ihm und mit seinem Sohn im Klavierduo.</p>
+        <p id="fussnote-3"><span class="text-wine-700">3</span> Natürlich in den über 1000 Aufnahmen von Fresedos Orchester gibt es viele ausgezeichnete Instrumental-Aufnahmen.</p>
+    </div>
+</ChapterPage>

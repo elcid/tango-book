@@ -1,0 +1,20 @@
+---
+interface Props {
+  href: string;
+  label?: string;
+}
+
+const { href, label = "Video auf YouTube ansehen" } = Astro.props;
+---
+
+<a
+  href={href}
+  class="inline-flex items-center gap-2 rounded-full border border-wine-700 px-4 py-2 text-sm font-medium text-wine-700 transition hover:bg-wine-700 hover:text-white"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true">
+    <path d="M8 5v14l11-7z" />
+  </svg>
+  {label}
+</a>

@@ -1,9 +1,12 @@
 ---
+import YouTubeLink from './YouTubeLink.astro';
+
 interface Props {
   title: string;
   content: string;
   image: string;
   videoUrl: string;
+  videoLabel?: string;
   videoCaption?: string;
   imageCaption?: string;
   section?: string;
@@ -15,6 +18,7 @@ const {
   content,
   image,
   videoUrl,
+  videoLabel = "Video auf YouTube ansehen",
   videoCaption,
   imageCaption,
   section,
@@ -42,17 +46,7 @@ const {
       <Fragment set:html={content} />
     </p>
     <div class="flex flex-wrap items-center gap-3">
-      <a
-        href={videoUrl}
-        class="inline-flex items-center gap-2 rounded-full border border-wine-700 px-4 py-2 text-sm font-medium text-wine-700 transition hover:bg-wine-700 hover:text-white"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true">
-          <path d="M8 5v14l11-7z" />
-        </svg>
-        Video auf YouTube ansehen
-      </a>
+      <YouTubeLink href={videoUrl} label={videoLabel} />
       {section && (
         <span class="rounded-full bg-wine-50 px-3 py-1 text-sm text-wine-800">{section}</span>
       )}
