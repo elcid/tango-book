@@ -10,8 +10,6 @@ export interface Props {
   pageType?: string;
 }
 
-const baseUrl = new URL(import.meta.env.BASE_URL, Astro.site).href;
-
 const {
   title,
   description,
@@ -20,7 +18,7 @@ const {
   pageType = "article",
 } = Astro.props;
 
-const url = canonicalURL ?? baseUrl;
+const url = canonicalURL ?? Astro.url.href;
 ---
 
 <!DOCTYPE html>
