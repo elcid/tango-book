@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://elcid.github.io/tango-book/sitemap-index.xml

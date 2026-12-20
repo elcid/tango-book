@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "pnpm astro dev",
     "build": "pnpm astro build",
+    "build:cloudflare": "astro build --config astro.config.cloudflare.mjs",
     "preview": "pnpm astro preview",
     "astro": "astro"
   },
